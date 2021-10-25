@@ -8,4 +8,4 @@ I think it's obvious to say that the map is easy to navigate because of how smal
 
 Overall the feedback that I got was positive. One of the things that was mentioned in the comments were to add additional areas in the water and I am going to proceed with making a underground walkway so players can go on both sides of the bridge.
 
-Link to playtest 2: https://github.com/Vantrono/Qwoke/blob/main/Quake%20Deathmatch%20Map%20Feedback%20(Dat)%20(Edit)%20Microsoft%20Forms.pdf
+Link to [Playtest 2](https://github.com/Vantrono/Qwoke/blob/main/Quake%20Deathmatch%20Map%20Feedback%20(Dat)%20(Edit)%20Microsoft%20Forms.pdf)
