@@ -3,7 +3,6 @@ This was my last playtest and Overall it went pretty well.
 Here are some graphs on how I did.
 
 ![](https://github.com/Vantrono/InnerDungeon/blob/main/Screenshots/Data2.PNG)
-![](https://github.com/Vantrono/InnerDungeon/blob/main/Screenshots/Data.PNG)
 ![](https://github.com/Vantrono/InnerDungeon/blob/main/Screenshots/Data3.PNG)
 ![](https://github.com/Vantrono/InnerDungeon/blob/main/Screenshots/Data4.PNG)
 
