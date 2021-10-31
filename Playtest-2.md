@@ -11,5 +11,5 @@ It also looks like I didn't make the map more difficult to navigate when I creat
 
 ![](https://github.com/Vantrono/InnerDungeon/blob/main/Capture2.PNG)
 
-Link to [Playtest 1](https://github.com/Vantrono/Qwoke/blob/main/Quake%20Deathmatch%20Map%20Feedback%202nd%20Prototype%20(Dat)%20(Edit)%20Microsoft%20Forms.pdf)
+Link to [Playtest 2](https://github.com/Vantrono/Qwoke/blob/main/Quake%20Deathmatch%20Map%20Feedback%202nd%20Prototype%20(Dat)%20(Edit)%20Microsoft%20Forms.pdf)
 
