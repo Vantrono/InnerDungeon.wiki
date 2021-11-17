@@ -1,5 +1,5 @@
 * Minimum path width - 33
-- Maximum path height - 63
+- Maximum height - 63
 
 * Half cover height - 32
 * Full cover height - 56
